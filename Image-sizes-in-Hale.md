@@ -1,6 +1,6 @@
 When an image is uploaded to the theme, WordPress generates five versions of the image with the following dimensions:
 
-| Size            | Name         | Crops   | Custom size |
+| Size            | Name         | Crops   | Added by us |
 | --------------- | ------------ | ------- | ----------- |
 | Original upload | full         |         |             |
 | 150 × 150       | thumbnail    | Yes     |             |

@@ -2,12 +2,12 @@ When an image is uploaded to the theme, WordPress generates five versions of the
 
 | Size            | Name         | Cropped | Crop-direction |
 | --------------- | ------------ | ------- | -------------- |
-| Original upload | Full         | No      |                |
+| Original upload | full         | No      |                |
 | 150 × 150       | thumbnail    | Yes     |                |
 | 300 × 188       | medium       | No      |                |
 | 768 × 481       | medium_large | No      |                |
 | 1024 × 641      | large        | No      |                |
-| 1366 × 683      | Hero         | Yes     |                |
+| 1366 × 683      | hero         | Yes     |                |
 | 1536 × 1536     | 1536x1536    |         |                |
 | 2048 × 2048     | 2048x2048    |         |                |
 

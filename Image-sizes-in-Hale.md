@@ -1,15 +1,15 @@
 When an image is uploaded to the theme, WordPress generates five versions of the image with the following dimensions:
 
-| Size            | Name         | Cropped | Crop-direction |
-| --------------- | ------------ | ------- | -------------- |
-| Original upload | full         | No      |                |
-| 150 × 150       | thumbnail    | Yes     |                |
-| 300 × 188       | medium       | No      |                |
-| 768 × 481       | medium_large | No      |                |
-| 1024 × 641      | large        | No      |                |
-| 1366 × 683      | hero         | Yes     |                |
-| 1536 × 1536     | 1536x1536    | No      |                |
-| 2048 × 2048     | 2048x2048    |         |                |
+| Size            | Name         | Cropped | 
+| --------------- | ------------ | ------- | 
+| Original upload | full         | No      | 
+| 150 × 150       | thumbnail    | Yes     | 
+| 300 max         | medium       | No      | 
+| 768 wide        | medium_large | No      | 
+| 1024 max        | large        | No      | 
+| 1366 × 683      | hero         | Yes     | 
+| 1536 max        | 1536x1536    | No      | 
+| 2048            | 2048x2048    | No      | 
 
 
 

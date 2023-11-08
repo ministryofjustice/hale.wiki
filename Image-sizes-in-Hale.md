@@ -8,8 +8,8 @@ When an image is uploaded to the theme, WordPress generates five versions of the
 | 768 wide        | medium_large |         |             |
 | 1024            | large        |         |             |
 | 1366 × 683      | hero         | Yes     | Yes         |
-| 1536            | 1536x1536    |         | Maybe       |
-| 2048            | 2048x2048    |         | Maybe       |
+| 1536            | 1536x1536    |         |             |
+| 2048            | 2048x2048    |         |             |
 
 
 

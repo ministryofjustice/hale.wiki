@@ -1,15 +1,15 @@
 When an image is uploaded to the theme, WordPress generates several versions of the image with the following dimensions:
 
-| Size            | Name         | Crops   | Added by us |
+| Size            | Name         | Crops   | Added by |
 | --------------- | ------------ | ------- | ----------- |
 | Original upload | full         |         |             |
-| 150 × 150       | thumbnail    | Yes     |             |
-| 300             | medium       |         |             |
-| 768 wide        | medium_large |         |             |
-| 1024            | large        |         |             |
-| 1366 × 683      | hero         | Yes     | Yes         |
-| 1536            | 1536x1536    |         |             |
-| 2048            | 2048x2048    |         |             |
+| 150 × 150       | thumbnail    | Yes     | WordPress   |
+| 300             | medium       |         | WordPres    |
+| 768 wide        | medium_large |         | WordPress   |
+| 1024            | large        |         | WordPress   |
+| 1366 × 683      | hero         | Yes     | Hale (us)   |
+| 1536            | 1536x1536    |         | WordPress   |
+| 2048            | 2048x2048    |         | WordPress   |
 
 
 

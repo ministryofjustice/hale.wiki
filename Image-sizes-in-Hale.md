@@ -1,4 +1,4 @@
-When an image is uploaded to the theme, WordPress generates five versions of the image with the following dimensions:
+When an image is uploaded to the theme, WordPress generates several versions of the image with the following dimensions:
 
 | Size            | Name         | Crops   | Added by us |
 | --------------- | ------------ | ------- | ----------- |

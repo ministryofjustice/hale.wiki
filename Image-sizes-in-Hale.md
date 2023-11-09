@@ -4,7 +4,7 @@ When an image is uploaded to the theme, WordPress generates several versions of 
 | --------------- | ------------ | ------- | ----------- |
 | Original upload | full         |         |             |
 | 150 × 150       | thumbnail    | Yes     | WordPress   |
-| 300             | medium       |         | WordPres    |
+| 300             | medium       |         | WordPress   |
 | 768 wide        | medium_large |         | WordPress   |
 | 1024            | large        |         | WordPress   |
 | 1366 × 683      | hero         | Yes     | Hale (us)   |

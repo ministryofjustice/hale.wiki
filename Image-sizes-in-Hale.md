@@ -6,7 +6,7 @@ When an image is uploaded to the theme, WordPress generates several versions of 
 | 150 × 150       | thumbnail    | Yes     | WordPress   |
 | 300             | medium       |         | WordPress   |
 | 768 wide        | medium_large |         | WordPress   |
-| 960 × 540       |              | Yes     | Hale (us)   |
+| 960 × 540       | largish_16x9 | Yes     | Hale (us)   |
 | 1024            | large        |         | WordPress   |
 | 1366 × 683      | hero         | Yes     | Hale (us)   |
 | 1536            | 1536x1536    |         | WordPress   |
